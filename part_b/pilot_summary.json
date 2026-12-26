@@ -1,0 +1,14 @@
+{
+ "candidates": 800,
+ "usable_authors": 380,
+ "authors_in_spread_check": 247,
+ "references": 24984,
+ "api_calls_this_run": 408,
+ "usd_this_run": 0.0408,
+ "age_within_author_sd": 3.93,
+ "age_total_sd": 5.13,
+ "age_adopters_needed": 749,
+ "cross_within_author_sd": 22.37,
+ "cross_total_sd": 26.09,
+ "cross_adopters_needed": 3488
+}

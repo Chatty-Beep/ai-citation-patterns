@@ -1,0 +1,9 @@
+,search_pct,review_pct,either_pct,writing_pct,style8_excess_pp,style8_ratio,delve_excess_pp,arcila_adoption_2023_25
+search_pct,1.0,0.45,0.7,-0.01,-0.02,0.17,0.11,0.05
+review_pct,0.45,1.0,0.91,0.1,0.3,0.03,0.22,0.32
+either_pct,0.7,0.91,1.0,0.04,0.24,0.15,0.13,0.28
+writing_pct,-0.01,0.1,0.04,1.0,0.35,-0.13,0.56,0.62
+style8_excess_pp,-0.02,0.3,0.24,0.35,1.0,0.49,0.14,0.28
+style8_ratio,0.17,0.03,0.15,-0.13,0.49,1.0,-0.35,-0.41
+delve_excess_pp,0.11,0.22,0.13,0.56,0.14,-0.35,1.0,0.41
+arcila_adoption_2023_25,0.05,0.32,0.28,0.62,0.28,-0.41,0.41,1.0

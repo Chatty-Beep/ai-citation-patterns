@@ -1,0 +1,14 @@
+*key*.txt
+.env
+__pycache__/
+cache/
+panel_cache/
+extra/
+raw/
+parts/
+*.pkl
+*.gz
+*.parquet
+*.zip
+*.xlsx
+*.log

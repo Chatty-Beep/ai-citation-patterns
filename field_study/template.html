@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>What scientists cite after ChatGPT</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;background:#e3ebe9;color:#182f41;font:15px/1.44 Arial,sans-serif}section{width:210mm;min-height:297mm;padding:14mm 15mm 17mm;background:white;margin:18px auto;position:relative;break-after:page}section:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;color:#076a66;font-weight:bold;font-size:11px;letter-spacing:1.3px;text-transform:uppercase}header{border-top:4px solid;padding-top:9px;margin-bottom:21px}footer{position:absolute;left:15mm;right:15mm;bottom:10mm;border-top:1px solid #bbcccb;padding-top:7px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;margin:0 0 16px;line-height:1.1;letter-spacing:-.8px}h1{font-size:42px}h2{font-size:34px}h3{font-size:17px;margin:19px 0 6px;color:#076a66}p{margin:8px 0 12px}.lead{font:20px/1.35 Georgia,serif}.small{font-size:13px;line-height:1.42;color:#405766}a{color:#006d66}table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}th,td{padding:6px 7px;text-align:right;border-bottom:1px solid #d6e2e0}th{background:#e7efee}th:first-child,td:first-child{text-align:left}svg{font:11.5px Arial;fill:#193347;width:100%}.trends{display:flex;gap:14px;margin:15px 0 5px}.trends svg{width:49%}.box{padding:13px 16px;border-left:4px solid #00736b;background:#edf5f3;margin:14px 0} .compact td{padding:3px 7px} .compact p{line-height:1.36}
+@media print{body{background:white}section{margin:0;height:297mm}*{print-color-adjust:exact}}
+</style>
+<section><header>Science of science <span>Research brief &nbsp; / &nbsp; 16 December 2026</span></header>
+<h1>What scientists cite after ChatGPT</h1>
+<p class="lead">Across 15 specialties, references became younger by about nine months. Citations crossed disciplines slightly more often. The evidence leaves AI’s role unresolved.</p>
+<p>We compared articles published in 2018–22 with those published in 2024–25. The sample covers economics, mathematics, computer science and physics. We set aside 2023 because many papers published that year were drafted before ChatGPT became available.</p>
+@@trends@@
+<p class="small">Annual means give equal weight to the four disciplines and to specialties within each. The shaded year marks the transition. The charts show publication dates, which can lag literature searches.</p>
+<h3>How did reference lists change?</h3>
+@@main_table@@
+<p class="small">Percentage points are abbreviated pp. The two components of citations outside the specialty are references to other disciplines and references within the same discipline but outside the specialty. Rounding can affect sums.</p>
+<div class="box"><b>The key comparison depends on economics.</b> In specialties with faster growth in AI-associated writing markers, the share of references going to other disciplines rose 5.07 points more than in slower-growth specialties. Excluding economics reduces that gap to 0.59 points. The marker tracks wording, and we cannot tell how authors found their references.</div>
+<p class="small">The selected sample covers 2,570 articles and 82,674 indexed references. The estimates describe a balanced set of specialties. They do not estimate the global share of scientific citations.</p>
+<footer>Research brief <span>01 &nbsp; / &nbsp; 04</span></footer></section>
+<section><header>Specialty results <span>2018–22 &nbsp; to &nbsp; 2024–25</span></header>
+<h2>Which specialties moved together?</h2>
+<p>All four computing specialties cited younger work. Mathematics split in both directions. Within physics, condensed matter and optics moved in opposite directions on both measures.</p>
+@@forest@@
+<p class="small">Dots show changes. Horizontal lines show 95% paper bootstrap intervals. Vertical lines mark zero. N counts sampled papers including 2023. Style Δ measures the percentage-point increase in abstracts with marker words. <b style="color:#00736b">Teal</b> and <b style="color:#b24921">orange</b> identify higher and lower growth within each discipline. Grey identifies the middle economics specialty.</p>
+<div class="box"><b>Finance and economics diverged.</b> Finance’s cross-discipline share rose 12.47 points while economics and econometrics fell 6.04 points. That 18.51-point contrast contributes 4.63 of the pooled 5.07 points. A change in the types of papers published could also produce this pattern.</div>
+<footer>Specialty results <span>02 &nbsp; / &nbsp; 04</span></footer></section>
+<section class="compact"><header>Comparison design <span>Differences in changes</span></header>
+<h2>Does the change track AI use?</h2>
+<p>We ranked specialties by growth in AI-associated writing markers within each discipline. The gap is the change for the higher half minus the change for the lower half. Economics compares finance with economics and econometrics. The middle specialty contributes to the means and continuous analysis.</p>
+@@discipline@@
+<p class="small">Age is in years. Cross measures the percentage of references leaving the discipline, in percentage points. Each discipline contributes one quarter of the pooled gap.</p>
+<h3>How much do the estimates depend on the comparison?</h3>
+@@checks@@
+<p><b>Uncertainty depends on what varies.</b> With specialties and ranks fixed, the 95% paper bootstrap ranges are −2.54 to +0.21 years and +0.52 to +10.00 points. Reassigning the ranks within disciplines gives two-sided permutation probabilities of 0.181 and 0.238. With just four disciplines, the evidence for a systematic difference is weak.</p>
+<p class="small">In a regression with discipline intercepts, each extra point of marker growth corresponds to −0.92 years and +2.11 cross-discipline points (permutation p = 0.124 and 0.278). The false break reverses both signs. Projecting a five-year linear trend is sensitive to pandemic-era fluctuations. Neither exercise establishes parallel trends.</p>
+<footer>Comparison design <span>03 &nbsp; / &nbsp; 04</span></footer></section>
+<section><header>Evidence and limitations <span>Methods &amp; sources</span></header>
+<h2>What the data can tell us</h2>
+<h3>From indexed links to a typical reference list</h3>
+<p>We drew 100 <a href="https://openalex.org/">OpenAlex</a> articles with indexed references per discipline and year. All 101,070 links from 3,200 papers matched a work ID. We retained every primary subfield with at least 90 papers over eight years. Of 82,674 links in those 15 specialties, 82,201 had usable dates and 82,578 had usable classifications. OpenAlex may miss books, older material and references without identifiers.</p>
+<p>Age equals citing year minus cited year. We excluded future dates and years before 1500 from age only. For field comparisons we used each work’s primary topic. Each paper received equal weight within its specialty-year, then each year equal weight within each period. The change in median age averages paper-level medians. An older bibliography alone would not show that previously neglected papers returned.</p>
+<h3>Search and writing measure different behaviours</h3>
+<p>We measured the rise from 2019–22 to 2024–25 in the share of abstracts matching any of eight terms — <i>delve, delves, delving, showcasing, underscores, intricate, meticulously, commendable</i>. This proxy draws on <a href="https://doi.org/10.1126/sciadv.adt3813">Kobak et al.</a> and can respond to changing topics and editorial styles. It cannot identify AI use in individual articles.</p>
+<p>The <a href="https://doi.org/10.1038/d41586-023-02980-0">2023 Nature survey</a> asks about generative AI in scientific search engines, but only at broad field level. Computing (17.5%) and maths (16.0%) ranked above physics (13.2%) and economics (13.0%). That split yields gaps of −0.44 years and −0.51 points. Four fields and self-selected respondents give little power to distinguish explanations.</p>
+<h3>What would strengthen the inference?</h3>
+<p>Specialty-level, repeated surveys linked to submission dates could distinguish discovery from writing. Publication lags, COVID, preprint growth, new journals and changes in indexing could all move these estimates. Only 367 papers contributed to the comparison of the same publication outlets across both periods. That check left the cross-discipline gap at 4.44 points, with some specialties represented by only a handful of papers.</p>
+<p class="small">The ranked comparison used 2,142 articles for age and 2,140 for mixing after dropping 2023, the middle economics group and unusable lists. We resampled articles 5,000 times within specialty-year. The intervals omit rank uncertainty and shared shocks. Permutation tests enumerate 1,296 higher–lower assignments or 82,944 continuous rankings and assume exchangeability. All checks are exploratory.</p>
+<p class="small"><b>Related evidence.</b> <a href="https://doi.org/10.1126/science.adw3000">Kusumegi et al.</a> found a decline in median reference age among adopters. Two preprints provide context. <a href="https://arxiv.org/abs/2607.20923">Zheng et al.</a> report increased cross-field citing. <a href="https://arxiv.org/abs/2611.16833">Chen et al.</a> document differences in citation behaviour predating widespread use. These studies use different populations and definitions.</p>
+<footer>Methods &amp; sources <span>04 &nbsp; / &nbsp; 04</span></footer></section></html>

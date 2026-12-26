@@ -1,0 +1,21 @@
+main                                       | sqa age: -2.50 [-3.00, -2.01] | sqa spread: -5.44 [-7.79, -3.08] | pf age: -3.47 [-4.04, -2.93] | pf spread: -7.20 [-9.99, -4.32]
+human lists dated one year earlier         | sqa age: -1.50 [-2.00, -1.00] | sqa spread: -4.21 [-6.44, -1.97] | pf age: -2.47 [-3.06, -1.89] | pf spread: -6.24 [-8.69, -3.71]
+only papers from 2022 or before            | sqa age: -2.58 [-3.08, -2.12] | sqa spread: -4.87 [-7.40, -2.55] | pf age: -3.40 [-3.92, -2.86] | pf spread: -6.97 [-9.50, -4.29]
+only papers 2023 or before, both sides     | sqa age: -2.63 [-3.10, -2.16] | sqa spread: -4.83 [-7.19, -2.39] | pf age: -3.54 [-4.09, -3.02] | pf spread: -8.19 [-11.03, -5.42]
+drop queries asking for dates/recent work  | sqa age: -2.42 [-2.89, -1.94] | sqa spread: -4.92 [-7.24, -2.73] | pf age: -3.51 [-4.10, -2.98] | pf spread: -6.78 [-9.50, -4.10]
+dated queries share {'pf': np.float64(0.037), 'sqa': np.float64(0.064)}
+         age    old  cross
+has                       
+False  10.86  35.07  30.79
+True   11.20  37.91  33.26 651
+within field
+        mean   sem
+has              
+False  0.03  0.31
+True  -0.04  0.29
+         count    mean     std  min  10%   50%    90%       max
+kind                                                           
+human  11816.0  1080.0  8015.0  1.0  6.0  58.0  934.0  308905.0
+pf     45892.0   210.0  2825.0  0.0  1.0  17.0  209.0  212044.0
+sqa    44127.0   378.0  4927.0  0.0  1.0  18.0  244.0  254253.0
+uncited share {'human': 0.0, 'pf': 0.086, 'sqa': 0.072}
